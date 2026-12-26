@@ -24,7 +24,6 @@ function playRound(humanChoice) {
   if (computerScore < 5 && humanScore < 5) {
     const computerChoice = getComputerChoice();
 
-    console.log(`${humanChoice} || ${computerChoice}`);
     //Determine winner
     if (computerChoice == humanChoice) {
       matchResult.textContent = `It's a draw`;
@@ -50,7 +49,8 @@ function playRound(humanChoice) {
 
     compScore.textContent = `${computerScore}`;
     humScore.textContent = `${humanScore}`;
-  } else {
+  }
+  if (computerScore == 5 || humanScore == 5) {
     showScores();
   }
 }
