@@ -1,13 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rock Paper Scissors</title>
-</head>
-<body>
-    
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="compOpts">
+        <button class="compChoice" id="rock">✊</button>
+        <button class="compChoice" id="paper">✋</button>
+        <button class="compChoice" id="scissors">✌️</button>
+        <button class="points" id="compScore">0</button>
+      </div>
+      <div class="matchRes"></div>
+      <div class="humOpts">
+        <button class="humChoice" onclick="playRound('rock')">✊</button>
+        <button class="humChoice" onclick="playRound('paper')">✋</button>
+        <button class="humChoice" onclick="playRound('scissors')">✌️</button>
+        <button class="points" id="humScore">0</button>
+      </div>
+      <div class="roundRes"></div>
+    </div>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
