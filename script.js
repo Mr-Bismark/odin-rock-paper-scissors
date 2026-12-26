@@ -67,6 +67,7 @@ function showScores() {
 
   const replay = document.createElement("button");
   replay.textContent = "Play Again";
+  replay.className = "replay";
 
   roundResult.appendChild(replay);
 
