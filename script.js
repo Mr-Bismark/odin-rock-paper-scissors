@@ -1,5 +1,9 @@
 let humanScore = 0;
 let computerScore = 0;
+const roundResult = document.querySelector(".roundRes");
+const compScore = document.querySelector("#compScore");
+const humScore = document.querySelector("#humScore");
+const matchResult = document.querySelector(".matchRes");
 
 function getComputerChoice() {
   //Generate random number
@@ -18,10 +22,7 @@ function getComputerChoice() {
 
 function playRound(humanChoice) {
   if (computerScore < 5 && humanScore < 5) {
-    const matchResult = document.querySelector(".matchRes");
     const computerChoice = getComputerChoice();
-    const compScore = document.querySelector("#compScore");
-    const humScore = document.querySelector("#humScore");
 
     console.log(`${humanChoice} || ${computerChoice}`);
     //Determine winner
@@ -55,7 +56,6 @@ function playRound(humanChoice) {
 }
 
 function showScores() {
-  const roundResult = document.querySelector(".roundRes");
   let stats = `Player: ${humanScore} \t Computer: ${computerScore}`;
   roundResult.innerHTML = `<p>${stats}</p>`;
 
@@ -64,4 +64,21 @@ function showScores() {
   } else if (computerScore > humanScore) {
     roundResult.innerHTML += "<p>Computer wins!!!</p>";
   }
+
+  const replay = document.createElement("button");
+  replay.textContent = "Play Again";
+
+  roundResult.appendChild(replay);
+
+  replay.addEventListener("click", reset);
+}
+
+function reset() {
+  computerScore = 0;
+  humanScore = 0;
+
+  matchResult.textContent = `...`;
+  roundResult.innerHTML = ``;
+  compScore.textContent = `${computerScore}`;
+  humScore.textContent = `${humanScore}`;
 }
