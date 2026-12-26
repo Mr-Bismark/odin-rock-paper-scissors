@@ -56,13 +56,13 @@ function playRound(humanChoice) {
 }
 
 function showScores() {
-  let stats = `Player: ${humanScore} \t Computer: ${computerScore}`;
+  let stats = `<span id="humStats">You: ${humanScore}</span><span id="compStats">Computer: ${computerScore}</span>`;
   roundResult.innerHTML = `<p>${stats}</p>`;
 
   if (humanScore > computerScore) {
-    roundResult.innerHTML += "<p>Player wins!!!</p>";
+    roundResult.innerHTML += `<p class="stats">You win!</p>`;
   } else if (computerScore > humanScore) {
-    roundResult.innerHTML += "<p>Computer wins!!!</p>";
+    roundResult.innerHTML += `<p class="stats">You lose!</p>`;
   }
 
   const replay = document.createElement("button");
@@ -70,7 +70,7 @@ function showScores() {
   replay.className = "replay";
 
   roundResult.appendChild(replay);
-
+  roundResult.classList.add("show");
   replay.addEventListener("click", reset);
 }
 
@@ -78,6 +78,7 @@ function reset() {
   computerScore = 0;
   humanScore = 0;
 
+  roundResult.classList.remove("show");
   matchResult.textContent = `...`;
   roundResult.innerHTML = ``;
   compScore.textContent = `${computerScore}`;
