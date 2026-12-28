@@ -14,10 +14,10 @@ body {
 .container {
   background-color: rgba(255, 255, 255, 0.103);
   max-width: 600px;
-  padding: 20px;
+  padding: 15px;
   box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.171);
   margin: auto;
-  margin-top: 50px;
+  margin-top: 20px;
   border-radius: 20px;
   align-items: center;
 }
@@ -25,7 +25,7 @@ body {
 .compChoice,
 .humChoice {
   padding: 10px;
-  font-size: 5em;
+  font-size: 3em;
   border-radius: 50%;
   border: 2px solid rgba(0, 0, 0, 0.24);
   background-color: rgba(4, 20, 109, 0.137);
@@ -50,14 +50,14 @@ body {
 
 .matchRes {
   text-align: center;
-  margin: 60px 0;
-  font-size: 1.3em;
+  margin: 30px 0;
+  font-size: 1.2em;
   color: white;
 }
 
 .points {
-  height: 80px;
-  width: 80px;
+  height: 50px;
+  aspect-ratio: 1 / 1;
   vertical-align: middle;
   padding: 5px;
   font-size: 2em;
@@ -80,8 +80,7 @@ body {
 .roundRes button {
   padding: 5px;
   font-size: 1em;
-
-  margin-top: 30px;
+  margin-top: 20px;
   border-radius: 10px;
   background-color: rgb(18, 177, 18);
   color: white;
@@ -90,7 +89,7 @@ body {
 
 .roundRes .stats {
   color: white;
-  font-size: 2em;
+  font-size: 1.5em;
   margin-top: 10px;
 }
 
@@ -110,10 +109,8 @@ body {
   font-size: 1.1em;
 }
 
-footer,
 h1 {
-  background-color: rgba(255, 255, 255, 0.103);
-  padding: 10px;
+  padding: 5px;
   text-align: center;
   color: rgba(255, 255, 255, 0.582);
 }
